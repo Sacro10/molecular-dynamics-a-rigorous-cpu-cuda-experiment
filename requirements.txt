@@ -1,0 +1,5 @@
+openmm==8.4.0
+numpy==2.4.6
+matplotlib==3.10.8
+mdtraj==1.11.0
+pytest==8.4.2

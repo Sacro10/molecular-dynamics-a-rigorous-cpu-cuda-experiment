@@ -1,0 +1,25 @@
+.F..                                                                     [100%]
+=================================== FAILURES ===================================
+_________________ test_smoke_outputs_are_complete_and_physical _________________
+
+    def test_smoke_outputs_are_complete_and_physical():
+        runs=list((ROOT/'results/smoke').glob('*K_seed*'))
+        assert len(runs)==6
+        for run in runs:
+            meta=json.loads((run/'metadata.json').read_text())
+>           assert all(json.loads((run/'checks.json').read_text())['checks'].values())
+E           AssertionError: assert False
+E            +  where False = all(dict_values([True, True, False, True, True, True, True]))
+E            +    where dict_values([True, True, False, True, True, True, True]) = <built-in method values of dict object at 0x10dc4ec00>()
+E            +      where <built-in method values of dict object at 0x10dc4ec00> = {'compactness_screen': True, 'connected_protein': True, 'density_screen': True, 'finite': True, ...}.values
+
+tests/test_pipeline.py:21: AssertionError
+=============================== warnings summary ===============================
+tests/test_pipeline.py::test_uncertainty_uses_replica_sample_sd
+  /Users/sacro/Documents/ChatGPT/NVIDIA/ubiquitin-openmm/.venv/lib/python3.11/site-packages/mdtraj/core/selection.py:47: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat(cache_size_limit=304)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_pipeline.py::test_smoke_outputs_are_complete_and_physical
+1 failed, 3 passed, 1 warning in 0.50s

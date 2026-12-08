@@ -1,0 +1,15 @@
+{
+  "source": "https://files.rcsb.org/download/1UBQ.pdb",
+  "source_sha256": "d4a6812d8951cf6594e6a0763f089e35f5a80b62acb3c117b2c5565228a7b161",
+  "preparation_seed": 1701,
+  "pH": 7.0,
+  "forcefield": [
+    "amber14-all.xml",
+    "amber14/tip3p.xml"
+  ],
+  "atoms": 17171,
+  "residues": 5408,
+  "preparation_s": 2.107588042039424,
+  "openmm": "8.4",
+  "system_sha256": "8b2c1e03abdbf76a7fa7ea505901e26af1f6ea7bc9d12269da9cf9403b9f3d4e"
+}

@@ -1,0 +1,60 @@
+{
+  "config": {
+    "label": "smoke_only",
+    "temperatures_K": [
+      300,
+      330
+    ],
+    "seeds": [
+      20261,
+      20262,
+      20263
+    ],
+    "minimize_iterations": 100,
+    "equilibration_steps": 100,
+    "production_steps": 200,
+    "report_interval_steps": 20,
+    "benchmark_warmup_steps": 20,
+    "benchmark_steps": 200
+  },
+  "platform": "CPU",
+  "platform_properties": {
+    "Threads": "2",
+    "DeterministicForces": "false"
+  },
+  "temperature_K": 300,
+  "seed": 20261,
+  "velocity_seed": 120261,
+  "setup_s": 0.40821912500541657,
+  "minimization_s": 13.301412125001661,
+  "equilibration_s": 3.4153379580238834,
+  "production_s": 6.9695374169969,
+  "initial_potential_kJ_mol": -111979.66758388543,
+  "minimized_potential_kJ_mol": -111944.96453582519,
+  "benchmark_s": 7.604150417027995,
+  "benchmark_steps": 200,
+  "benchmark_ns": 0.0004,
+  "ns_per_day": 4.544886424472838,
+  "production_ns_per_day": 4.95872221242648,
+  "host": {
+    "system": "Darwin",
+    "node": "Bens-MacBook-Air-1244.local",
+    "release": "25.3.0",
+    "version": "Darwin Kernel Version 25.3.0: Wed Jan 28 20:54:55 PST 2026; root:xnu-12377.91.3~2/RELEASE_ARM64_T8132",
+    "machine": "arm64",
+    "processor": "arm"
+  },
+  "python": "3.11.15",
+  "versions": {
+    "openmm": "8.4.0",
+    "numpy": "2.2.6",
+    "mdtraj": "1.11.0",
+    "matplotlib": "3.10.8"
+  },
+  "gpu_inventory": "unavailable",
+  "atoms": 17171,
+  "system_sha256": "8b2c1e03abdbf76a7fa7ea505901e26af1f6ea7bc9d12269da9cf9403b9f3d4e",
+  "topology_sha256": "ba29838649536f6aefbda491a299635dae542cf3d2e27cb56cd2a5df85080df3",
+  "version_metadata_note": "NumPy distribution metadata still included stale 2.2.6 at capture. Imported NumPy module verified as 2.4.6 in this environment; duplicate metadata removed. OpenMM dynamics do not use NumPy in this driver.",
+  "verified_numpy_module_version": "2.4.6"
+}

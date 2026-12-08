@@ -1,0 +1,1 @@
+{"label":"planned_scientific_run","temperatures_K":[300,330],"seeds":[20261,20262,20263],"minimize_iterations":1000,"equilibration_steps":500000,"production_steps":5000000,"report_interval_steps":5000,"benchmark_warmup_steps":5000,"benchmark_steps":50000}

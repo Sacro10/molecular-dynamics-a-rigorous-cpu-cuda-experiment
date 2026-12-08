@@ -1,0 +1,1 @@
+{"label":"smoke_only","temperatures_K":[300,330],"seeds":[20261,20262,20263],"minimize_iterations":100,"equilibration_steps":100,"production_steps":200,"report_interval_steps":20,"benchmark_warmup_steps":20,"benchmark_steps":200}

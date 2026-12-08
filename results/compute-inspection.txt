@@ -1,0 +1,29 @@
+{
+  "host": {
+    "system": "Darwin",
+    "node": "Bens-MacBook-Air-1244.local",
+    "release": "25.3.0",
+    "version": "Darwin Kernel Version 25.3.0: Wed Jan 28 20:54:55 PST 2026; root:xnu-12377.91.3~2/RELEASE_ARM64_T8132",
+    "machine": "arm64",
+    "processor": "arm"
+  },
+  "cpu_count": 10,
+  "openmm": "8.4",
+  "platforms": [
+    "Reference",
+    "CPU",
+    "OpenCL"
+  ],
+  "nvidia_smi": {
+    "unavailable": "[Errno 2] No such file or directory: 'nvidia-smi'"
+  },
+  "linux_cpu": {
+    "unavailable": "[Errno 2] No such file or directory: 'lscpu'"
+  },
+  "mac_cpu_memory": {
+    "returncode": 0,
+    "stdout": "machdep.cpu.brand_string: Apple M4\nhw.memsize: 17179869184\n",
+    "stderr": ""
+  },
+  "cuda_status": "pending until a CUDA Context and measured workload succeed"
+}

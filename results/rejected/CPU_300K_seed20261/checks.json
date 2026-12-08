@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "finite": true,
+    "frame_count": true,
+    "minimization_lowered_energy": false,
+    "connected_protein": true,
+    "compactness_screen": true,
+    "temperature_screen": true,
+    "density_screen": true
+  },
+  "max_protein_bond_nm": 0.18605457246303558,
+  "warning": "Broad smoke screens, not proof of equilibrated physics."
+}
