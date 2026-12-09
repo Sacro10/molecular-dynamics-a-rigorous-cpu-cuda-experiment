@@ -97,7 +97,7 @@ def main():
         fields=[f'{g[m+"_mean"]:.4g} ± {g[m+"_sd"]:.2g}' for m in ['ca_rmsd_nm','heavy_rg_nm','protein_hbonds','potential_kJ_mol','temperature_mean_K','ns_per_day','setup_s']]
         lines.append(f'| {g["platform"]} | {g["temperature_K"]} | {g["n_replicates"]} | '+ ' | '.join(fields)+' |')
     if not any(r['platform']=='CUDA' for r in rows):
-        lines.append('| CUDA | — | 0 | Pending | Pending | Pending | Pending | Pending | Pending | Pending |')
+        lines += ['', 'Scope: measured CPU results only. CUDA is an optional future extension; no GPU measurement or speedup is reported.']
     lines += ['',f'Physical screening: {sum(r["checks_pass"] for r in rows)}/{len(rows)} runs passed. See per-run checks.json.','', 'Timing intervals include synchronization. Smoke timings are short and noisy. This table does not calculate CPU/GPU speedup.']
     if smoke: lines += ['', 'Measured temperatures have not equilibrated to the thermostat targets. These structural and energy values describe initial relaxation only; no temperature-effect conclusion is supported.']
     (base/'RESULTS.md').write_text('\n'.join(lines)+'\n')

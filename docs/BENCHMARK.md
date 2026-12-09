@@ -1,6 +1,8 @@
-# Benchmark boundaries and comparison rules
+# CPU timing boundaries and optional platform comparison
 
-Use the same frozen `system.xml`, solvated PDB, config, temperature, seed, timestep, PME settings and steps on CPU and CUDA. The run metadata stores system and topology hashes. CPU uses two threads by default; CUDA uses mixed precision on device 0. Record actual platform properties, OpenMM/Python/dependency versions, OS, CPU inventory and `nvidia-smi`. Different precision and hardware are explicit experimental factors; do not expect identical trajectories.
+The current release reports CPU measurements only. CUDA comparison is optional future work; no GPU results or speedup exist.
+
+For a future platform comparison, use the same frozen `system.xml`, solvated PDB, config, temperature, seed, timestep, PME settings and steps on CPU and CUDA. The run metadata stores system and topology hashes. CPU uses two threads by default; CUDA uses mixed precision on device 0. Record actual platform properties, OpenMM/Python/dependency versions, OS, CPU inventory and `nvidia-smi`. Different precision and hardware are explicit experimental factors; do not expect identical trajectories.
 
 Preparation time is recorded once in `data/prepared/provenance.json`. Per-replica `setup_s` covers XML deserialization, integrator/context construction, position upload and first synchronized energy calculation (which may trigger initialization). PDB loading occurs before the loop and is excluded. Minimization, equilibration and production including reporters have independent wall times. Setup must never be added to the steady-state throughput interval.
 
@@ -12,7 +14,7 @@ After production, remove reporters and advance the configured warmup steps. An e
 
 For a credible comparison, run CPU and CUDA sequentially on the same Linux host, with stable power/thermal conditions and no competing workload. Repeat across all three seeds and inspect spread; report the two temperature groups separately. Record GPU driver, CUDA runtime, GPU memory, CPU core allocation and container digest if used. Keep all context setup samples rather than hiding the first one. Compare matched group mean throughputs only after config and hash equality checks; report speedup with variability and raw timings. Cross-machine results must name both hosts and cannot isolate the effect of CUDA alone.
 
-Current CUDA status: **pending**. Local installed platforms are Reference, CPU and OpenCL; no CUDA platform or `nvidia-smi` is available. No GPU benchmark or speedup has been calculated. The supplied CPU Dockerfile and native Linux CUDA instructions have not been validated on Linux hardware.
+CUDA is **outside the current CPU release**. Local installed platforms are Reference, CPU and OpenCL; no CUDA platform or `nvidia-smi` is available. No GPU benchmark or speedup has been calculated. The supplied CPU Dockerfile and native Linux CUDA instructions have not been validated on Linux hardware.
 
 Once both measured datasets exist, validate workload identity and calculate a speedup table with:
 

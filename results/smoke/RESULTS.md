@@ -6,7 +6,8 @@ Smoke only. Values are mean ± sample SD across replica means; frames are not in
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | CPU | 300 | 3 | 0.05548 ± 0.0016 | 1.191 ± 0.0048 | 68.57 ± 0.76 | -2.381e+05 ± 5.2e+02 | 256.8 ± 0.74 | 4.267 ± 2 | 0.3551 ± 0.1 |
 | CPU | 330 | 3 | 0.05539 ± 0.0021 | 1.191 ± 0.0046 | 67.73 ± 0.32 | -2.346e+05 ± 8.9e+02 | 274.2 ± 4 | 5.549 ± 1.6 | 0.456 ± 0.19 |
-| CUDA | — | 0 | Pending | Pending | Pending | Pending | Pending | Pending | Pending |
+
+Scope: measured CPU results only. CUDA is an optional future extension; no GPU measurement or speedup is reported.
 
 Physical screening: 6/6 runs passed. See per-run checks.json.
 

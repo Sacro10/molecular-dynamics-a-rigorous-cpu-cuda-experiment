@@ -35,7 +35,9 @@ The pipeline writes one mean per trajectory, then mean ± sample SD across repli
 
 Finite values, frame counts, energy reduction, protein connectivity (<0.25 nm bonds), heavy-atom Rg (0.5–2.0 nm), density (0.8–1.3 g/mL), and a broad mean-temperature range (50–1000 K) are automated smoke screens. These permissive thresholds catch gross failures; they cannot establish equilibration or integration accuracy. The DCD/CSV outputs permit tighter scientific validation, timestep sensitivity and structural inspection.
 
-## 5. Explain why GPU acceleration matters
+## 5. Explain the CPU result and optional GPU extension
+
+This release demonstrates the CPU workflow and its validation limits. GPU acceleration is a future extension, not a measured result.
 
 At each MD step, OpenMM evaluates many forces and advances coupled coordinates. Nonbonded pair calculations and PME work offer parallel computation that CUDA can execute on NVIDIA GPUs. Faster sampling can make independent replicas and longer windows practical. Speed alone does not fix force-field bias or insufficient sampling.
 
